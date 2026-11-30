@@ -117,7 +117,22 @@ body.night {
     background-repeat: no-repeat;
     transform: rotate(40deg);
 }
+/* Slider styles */
+.slider  {
 
+}
+.slider__slide {
+    height: 100vh;
+}
+.slider__img {
+    height: 100%;
+    object-fit: cover;
+}
+.slick-track {
+    cursor: grab;
+    display: flex; 
+
+}
 @media (max-width: 768px) {
     .menu, .control-button-wrapper {
         display: none;
