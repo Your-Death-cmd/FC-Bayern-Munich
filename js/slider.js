@@ -2,6 +2,7 @@ $('.slider').slick({
   dots: true,
   infinite: true,
   speed: 300,
-  slidesToShow: 3,
+  slidesToShow: 1,
+  arrows: true,
   adaptiveHeight: true
 });
