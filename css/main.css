@@ -1,3 +1,29 @@
+/* .parent {
+    width: 800px;
+    height: 800px;
+    border: 10px solid blanchedalmond
+}
+.child {
+    position:absolute;
+    width: 100px;
+    height: 100px;
+    z-index: 1;
+}
+.child-1 {
+    background-color: crimson;
+
+}
+.child-2 {
+    background-color: limegreen;
+    top: 80px;
+    left: 10px;
+
+}
+.child-3 {
+    background-color: forestgreen;
+    left: 50px;
+    top: 50px;
+} */
 * {
     box-sizing: border-box;
 }
@@ -123,27 +149,27 @@ main {
 .slider {
     width: 100%;
     position: relative;
-    overflow: hidden;
+    /* overflow: hidden; */
 }
 .slider__slide {
     width: 100%;
-    height: 650px;
+    height: 100vh;
     position: relative;
-    overflow: hidden;
+    /* overflow: hidden; */
 }
 .slider__img {
     width: 100%;
     height: 100%;
     display: block;
-    object-fit: contain;
+    object-fit: cover;
 }
 .slider__content {
     position: absolute;
-    top: 44%;
-    left: 8%;
+    top: 50%;
+    left: 12%;
+    transform: translateY(-50%);
     color: white;
     z-index: 2;
-    transform: rotate(-1deg);
 }
 .slider__subtitle {
     margin: 0 0 17px;
