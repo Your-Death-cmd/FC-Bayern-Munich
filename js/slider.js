@@ -1,8 +1,9 @@
 $('.slider').slick({
   dots: true,
   infinite: true,
-  speed: 300,
+  speed: 200,
   slidesToShow: 1,
   arrows: true,
-  adaptiveHeight: true
+  adaptiveHeight: true,
+  autoplay: true
 });
